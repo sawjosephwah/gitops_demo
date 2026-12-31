@@ -5,7 +5,7 @@ DevOps delivery flow with Docker, Amazon ECR, Kubernetes, Helm, and ArgoCD
 dev
 The application has no database, authentication, persistent storage, or
 external API dependencies.
-
+uat
 ## Endpoints
 
 | Endpoint | Response | Purpose |
