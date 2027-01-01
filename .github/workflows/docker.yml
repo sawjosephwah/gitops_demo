@@ -34,7 +34,7 @@ jobs:
         run: |
           if [[ "$GITHUB_REF" == "refs/heads/main" ]]; then
             ENVIRONMENT=production
-            VALUES_FILE=values-prod.yaml
+            VALUES_FILE=values.yaml
 
           elif [[ "$GITHUB_REF" == "refs/heads/dev" ]]; then
             ENVIRONMENT=dev
