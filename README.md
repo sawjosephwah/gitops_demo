@@ -25,7 +25,7 @@ docker build -t gitops-demo-app .
 ```
 
 Start the container:
-
+sdfafsa
 ```sh
 docker run -d \
   --name gitops-demo-app \
